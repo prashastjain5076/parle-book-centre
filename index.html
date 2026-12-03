@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Parle Book Centre, a Vile Parle bookstore serving students, parents and educators since the late 1960s. Browse books and send enquiries.">
+  <title>Parle Book Centre | Vile Parle, Mumbai</title>
+  <link rel="icon" href="assets/pbc-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner">
+    <span>A Vile Parle bookstore with roots in the late 1960s</span>
+    <a href="tel:+918591418988">Call the store · +91 85914 18988</a>
+  </div></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Parle Book Centre home"><img src="assets/pbc-logo.png" alt="PBC Distributors – Parle Book Centre"></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#catalogue">Books & Stationery</a><a href="#story">Our Story</a><a href="#institutional">For Institutions</a><a href="#contact">Visit Us</a>
+      </nav>
+      <a class="nav-cta" href="#catalogue">Browse the catalogue</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-intro">
+          <p class="eyebrow">PARLE BOOK CENTRE · VILE PARLE WEST</p>
+          <h1>A familiar name in books,<br><em>part of Vile Parle's story.</em></h1>
+          <p class="hero-text">For generations, students, parents and teachers have turned to Parle Book Centre for the books and learning resources they need. Today, that same neighbourhood bookstore is making it easier to find and enquire about them online.</p>
+          <a class="button button-red" href="#catalogue">Browse books & stationery <span>→</span></a>
+        </div>
+        <figure class="heritage-photo">
+          <img src="https://pbcdistributors.in/wp-content/uploads/2025/10/parle-bookcentre.webp" alt="Historic photograph of the Parle Book Centre shop and its team">
+          <figcaption><span>From the PBC archives</span> The bookstore and its people — the roots of the PBC journey.</figcaption>
+        </figure>
+        <div class="heritage-note">
+          <span class="heritage-year">Since the late 1960s</span>
+          <p>What began as a local bookshop grew through everyday relationships with learners, families, schools and educators.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-search">
+      <div class="container search-panel">
+        <div><p class="eyebrow">A LITTLE HELP FINDING THE RIGHT BOOK</p><h2>What are you looking for?</h2><p>Search the sample catalogue or start with a category below.</p></div>
+        <form class="search-form" id="searchForm"><label class="sr-only" for="searchInput">Search books and categories</label><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Book, subject, exam or stationery…"><button type="submit">Search</button></form>
+      </div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">FOR CLASSROOMS, CAMPUSES & CURIOUS MINDS</p><h2>Browse by category</h2></div><p>Find your way through school books, college texts, exam preparation, children's reading and everyday stationery.</p></div>
+        <div class="category-grid">
+          <button class="category-card active" data-category="All"><span class="category-icon">▤</span><strong>All collections</strong><small>See the full selection</small></button>
+          <button class="category-card" data-category="School Books"><span class="category-icon">▥</span><strong>School books</strong><small>Textbooks & curriculum</small></button>
+          <button class="category-card" data-category="College & Reference"><span class="category-icon">▧</span><strong>College & reference</strong><small>Academic subjects</small></button>
+          <button class="category-card" data-category="Competitive Exams"><span class="category-icon">✎</span><strong>Competitive exams</strong><small>Preparation resources</small></button>
+          <button class="category-card" data-category="Children's Books"><span class="category-icon">☆</span><strong>Children's books</strong><small>Stories & learning</small></button>
+          <button class="category-card" data-category="Stationery"><span class="category-icon">✐</span><strong>Stationery</strong><small>School & office needs</small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalogue-section" id="catalogue">
+      <div class="container">
+        <div class="section-heading catalogue-heading"><div><p class="eyebrow">A STARTING POINT FOR YOUR SEARCH</p><h2>Books & everyday essentials</h2><p class="catalogue-subtitle">Choose an item to add it to your enquiry list.</p></div>
+          <div class="catalogue-tools"><label class="sr-only" for="categoryFilter">Filter by category</label><select id="categoryFilter"><option value="All">All categories</option><option>School Books</option><option>College & Reference</option><option>Competitive Exams</option><option>Children's Books</option><option>Stationery</option></select><button class="cart-button" id="openCart" type="button">Enquiry list <span id="cartCount">0</span></button></div>
+        </div>
+        <div class="sample-note"><strong>Please note:</strong> This is a sample catalogue prepared for the website project. Titles, editions, prices and availability should be confirmed with the store before ordering.</div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="no-results" id="noResults" hidden>No matching items found. Try another search or category.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="container">
+        <div class="story-heading"><p class="eyebrow">A STORY THAT BEGAN IN VILE PARLE</p><h2>From a neighbourhood bookshop<br>to a wider world of learning.</h2></div>
+        <div class="story-grid">
+          <div class="story-copy">
+            <p>Parle Book Centre was founded by <strong>Mr. Vasant Shamji Shah</strong> in the late 1960s. Its early days were rooted in a simple purpose: helping local students, parents and teachers find the books and school supplies they needed.</p>
+            <p>One of its early institutional relationships was with Jamnabai Narsee School. Over time, the store's work reached beyond the neighbourhood as schools sought a wider range of academic and curriculum resources.</p>
+            <p>In 2002, a dedicated division began supporting international curriculum materials. In 2005, the distribution journey grew further with the establishment of PBC Distributors.</p>
+            <p>The business has grown, but its starting point remains a bookstore in Vile Parle — built on service, familiarity and the everyday value of a good book.</p>
+          </div>
+          <div class="family-portraits">
+            <article class="person-card"><img src="https://pbcdistributors.in/wp-content/uploads/2025/10/vasant-shamji-shah.webp" alt="Portrait of founder Vasant Shamji Shah"><div><span>THE FOUNDER</span><h3>Vasant Shamji Shah</h3><p>Founded Parle Book Centre and laid the foundations of the family business.</p></div></article>
+            <article class="person-card"><img src="https://pbcdistributors.in/wp-content/uploads/2025/09/nilesh-shah.webp" alt="Portrait of Nilesh Vasant Shah"><div><span>THE NEXT CHAPTER</span><h3>Nilesh Vasant Shah</h3><p>Built on the bookstore's roots and established PBC Distributors in 2005.</p></div></article>
+          </div>
+        </div>
+        <div class="timeline">
+          <div><strong>Late 1960s</strong><span>Parle Book Centre begins in Vile Parle.</span></div>
+          <div><strong>2002</strong><span>Dedicated international curriculum division.</span></div>
+          <div><strong>2005</strong><span>PBC Distributors is established.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="institutional-section" id="institutional"><div class="container institutional-grid">
+      <div><p class="eyebrow eyebrow-light">FOR SCHOOLS & EDUCATIONAL INSTITUTIONS</p><h2>From individual book lists<br>to institutional needs.</h2></div>
+      <div><p>The PBC journey has grown to include educational resources and institutional supply. Schools and educators can get in touch about curriculum materials, teacher resources, stationery and bulk requirements.</p><a class="button button-light" href="mailto:info@pbcdistributors.com?subject=Institutional%20Enquiry">Make an institutional enquiry <span>→</span></a></div>
+    </div></section>
+
+    <section class="contact-strip" id="contact"><div class="container contact-grid">
+      <div><p class="eyebrow eyebrow-light">COME BY OR GET IN TOUCH</p><h2>Still happy to help<br>you find your book.</h2><p>Share a book list or send an enquiry. The store can help confirm availability and details.</p></div>
+      <div class="contact-details">
+        <div><small>FIND THE STORE</small><p>Shop No. 5, 6 & 7, Gala Hub,<br>Lajpatrai Road, Vile Parle (West),<br>Mumbai – 400056</p></div>
+        <div><small>CALL</small><p><a href="tel:+918591418988">+91 85914 18988</a><br><a href="tel:+919653397902">+91 96533 97902</a><br><a href="tel:+919820150942">+91 98201 50942</a></p></div>
+        <div><small>EMAIL</small><p><a href="mailto:info@pbcdistributors.com">info@pbcdistributors.com</a></p></div>
+        <div class="contact-actions"><a class="button button-light" href="https://wa.me/918591418988" target="_blank" rel="noopener">WhatsApp the store ↗</a><a class="social-link" href="https://www.instagram.com/parlebookcenter/" target="_blank" rel="noopener">Follow on Instagram ↗</a></div>
+      </div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><img src="assets/pbc-logo.png" alt="Parle Book Centre logo"><p>Parle Book Centre<br><span>A bookstore rooted in Vile Parle.</span></p><small>© <span id="year"></span> Parle Book Centre · Website project demonstration</small></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay" hidden><div class="cart-backdrop" id="closeCartBackdrop"></div><aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cartTitle">Enquiry list</h2></div><button id="closeCart" aria-label="Close enquiry list">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your enquiry list is empty.</p></div>
+    <div class="cart-foot"><p>Send your selected items to the store on WhatsApp. The store will confirm availability and pricing.</p><button class="button button-red full-button" id="sendWhatsApp">Send enquiry on WhatsApp →</button></div>
+  </aside></div>
+  <script src="js/script.js"></script>
+</body></html>
